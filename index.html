@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Morocco Chauffeur, chauffeur privé à Rabat. Transferts aéroport, trajets inter-villes et excursions au Maroc. Demandez votre devis par WhatsApp.">
+<meta name="theme-color" content="#0d1c28">
+<title>Morocco Chauffeur — Chauffeur privé au Maroc</title>
+<link rel="icon" href="logo.webp">
+<link rel="stylesheet" href="style.css">
+<script src="languages.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header><div class="wrap header">
+<a class="brand" href="#" aria-label="Morocco Chauffeur, accueil"><img src="logo.webp" alt=""><span>MOROCCO <strong>CHAUFFEUR</strong></span></a>
+<div class="header-controls">
+<details class="language-menu">
+<summary aria-label="Choisir la langue"><span class="language-flag" aria-hidden="true">🇫🇷</span><span class="language-code" aria-hidden="true">FR</span></summary>
+<ul>
+<li><a href="?lang=fr" hreflang="fr" lang="fr"><span class="language-flag" aria-hidden="true">🇫🇷</span><bdi>Français</bdi></a></li>
+<li><a href="?lang=en" hreflang="en" lang="en"><span class="language-flag" aria-hidden="true">🇬🇧</span><bdi>English</bdi></a></li>
+<li><a href="?lang=es" hreflang="es" lang="es"><span class="language-flag" aria-hidden="true">🇪🇸</span><bdi>Español</bdi></a></li>
+<li><a href="?lang=ar" hreflang="ar" lang="ar"><span class="language-flag" aria-hidden="true">🇲🇦</span><bdi>العربية</bdi></a></li>
+<li><a href="?lang=de" hreflang="de" lang="de"><span class="language-flag" aria-hidden="true">🇩🇪</span><bdi>Deutsch</bdi></a></li>
+</ul>
+</details>
+<details class="section-menu">
+<summary aria-label="Ouvrir le menu"><span class="menu-icon" aria-hidden="true"></span></summary>
+<nav aria-label="Navigation principale">
+<ul>
+<li><a href="#services">Services</a></li>
+<li><a href="#tarifs">Tarifs</a></li>
+<li><a href="#excursions">Excursions</a></li>
+</ul>
+</nav>
+</details>
+</div>
+</div>
+</header>
+<a class="floating-whatsapp" href="https://wa.me/212775107098?text=Bonjour%20Morocco%20Chauffeur%2C%20je%20souhaite%20r%C3%A9server%20un%20trajet." aria-label="Réserver sur WhatsApp">
+<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="currentColor">
+<path d="M17.47 14.38c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48a8.98 8.98 0 0 1-1.66-2.06c-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12.04 2a9.94 9.94 0 0 0-8.61 14.9L2 22l5.24-1.37A9.95 9.95 0 1 0 12.04 2zm0 18.23c-1.49 0-2.95-.4-4.22-1.16l-.3-.18-3.11.82.83-3.04-.2-.31a8.29 8.29 0 1 1 7 3.87z"/>
+</svg>
+<span>WhatsApp</span>
+</a>
+<main>
+<section class="hero" aria-labelledby="headline"><div class="wrap hero-inner">
+<p class="availability">Service de chauffeur privé — Disponible 24/7</p>
+<h1 id="headline">Le Maroc,<br><em>à votre rythme.</em></h1>
+<p class="intro">Transferts aéroport, trajets inter-villes et excursions privées au départ de Rabat et partout au Maroc.</p>
+<div class="actions"><a class="button gold" href="#reservation">Demander un devis</a></div>
+</div></section>
+<div class="wrap booking-wrap"><section id="reservation" class="booking">
+<div class="booking-title"><h2>Votre trajet</h2><p>Recevez un devis et confirmez votre réservation sur WhatsApp.</p></div>
+<form id="ride">
+<div class="fields">
+<label>Service<select name="service"><option value="Transfert aéroport">Transfert aéroport</option><option value="Trajet inter-villes">Trajet inter-villes</option><option value="Chauffeur à la demande">Chauffeur à la demande</option><option value="Excursion privée">Excursion privée</option></select></label>
+<label>Départ<input name="pickup" placeholder="Aéroport, hôtel ou adresse" required maxlength="120"></label>
+<label>Destination<input name="destination" placeholder="Ville, hôtel ou adresse" required maxlength="120"></label>
+<label>Date<span class="booking-picker" dir="ltr">
+<span class="picker-value" aria-hidden="true">JJ/MM/AAAA</span>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></svg>
+<input name="date" type="date" required>
+</span></label>
+<label>Heure locale<span class="booking-picker" dir="ltr">
+<span class="picker-value" aria-hidden="true">HH:MM</span>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+<input name="time" type="time" required>
+</span></label>
+<label>Passagers<input name="passengers" type="number" min="1" value="1" required></label>
+<div class="phone-field">
+<label for="booking-phone">Téléphone / WhatsApp</label>
+<div class="phone-control" dir="ltr">
+<div class="phone-country">
+<span class="phone-prefix" aria-hidden="true">🇲🇦 +212</span>
+<select name="country" aria-label="Indicatif du pays">
+<option value="MA" data-prefix="+212" data-flag="🇲🇦" data-trunk="0">🇲🇦 Maroc (+212)</option>
+<option value="FR" data-prefix="+33" data-flag="🇫🇷" data-trunk="0">🇫🇷 France (+33)</option>
+<option value="GB" data-prefix="+44" data-flag="🇬🇧" data-trunk="0">🇬🇧 Royaume-Uni (+44)</option>
+<option value="ES" data-prefix="+34" data-flag="🇪🇸">🇪🇸 Espagne (+34)</option>
+<option value="DE" data-prefix="+49" data-flag="🇩🇪" data-trunk="0">🇩🇪 Allemagne (+49)</option>
+<option value="US" data-prefix="+1" data-flag="🇺🇸">🇺🇸 États-Unis (+1)</option>
+<option value="CA" data-prefix="+1" data-flag="🇨🇦">🇨🇦 Canada (+1)</option>
+<option value="BE" data-prefix="+32" data-flag="🇧🇪" data-trunk="0">🇧🇪 Belgique (+32)</option>
+<option value="IT" data-prefix="+39" data-flag="🇮🇹">🇮🇹 Italie (+39)</option>
+<option value="NL" data-prefix="+31" data-flag="🇳🇱" data-trunk="0">🇳🇱 Pays-Bas (+31)</option>
+<option value="CH" data-prefix="+41" data-flag="🇨🇭" data-trunk="0">🇨🇭 Suisse (+41)</option>
+<option value="PT" data-prefix="+351" data-flag="🇵🇹">🇵🇹 Portugal (+351)</option>
+<option value="AE" data-prefix="+971" data-flag="🇦🇪" data-trunk="0">🇦🇪 Émirats arabes unis (+971)</option>
+<option value="SA" data-prefix="+966" data-flag="🇸🇦" data-trunk="0">🇸🇦 Arabie saoudite (+966)</option>
+<option value="QA" data-prefix="+974" data-flag="🇶🇦">🇶🇦 Qatar (+974)</option>
+<option value="JO" data-prefix="+962" data-flag="🇯🇴" data-trunk="0">🇯🇴 Jordanie (+962)</option>
+<option value="TR" data-prefix="+90" data-flag="🇹🇷" data-trunk="0">🇹🇷 Turquie (+90)</option>
+<option value="EG" data-prefix="+20" data-flag="🇪🇬" data-trunk="0">🇪🇬 Égypte (+20)</option>
+<option value="">Autre pays</option>
+</select>
+</div>
+<input id="booking-phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Votre numéro" aria-describedby="booking-phone-help" maxlength="35" required>
+</div>
+<p class="phone-help" id="booking-phone-help" hidden>Saisissez le numéro complet avec son indicatif, par exemple +212 612 345 678.</p>
+</div>
+</div>
+<div class="form-bottom"><p>Le prix et la disponibilité sont confirmés par notre équipe.</p><button class="button gold" type="submit">Demander une réservation</button></div>
+</form>
+</section></div>
+<section class="wrap section" id="services"><p class="eyebrow">NOS SERVICES</p><h2>Un chauffeur pour chaque trajet</h2>
+<div class="service-grid">
+<article><img loading="lazy" src="pikupairport.jpeg" alt="Prise en charge de voyageurs à l’aéroport"><div><h3>Transferts aéroport</h3><p>Prise en charge à l’aéroport, à votre hôtel ou à votre adresse. Rabat, Casablanca, Marrakech, Fès et Tanger.</p><a href="#reservation" data-service="Transfert aéroport">Réserver un transfert</a></div></article>
+<article><img loading="lazy" src="intercity.webp" alt="Véhicule avec chauffeur sur la route"><div><h3>Trajets inter-villes</h3><p>Voyagez de porte à porte entre les villes du Maroc, à l’heure de votre choix.</p><a href="#reservation" data-service="Trajet inter-villes">Choisir un trajet</a></div></article>
+<article><img loading="lazy" src="back2.jpeg" alt="Chauffeur et voiture devant un hôtel"><div><h3>Chauffeur à la demande</h3><p>Un véhicule avec chauffeur à l’heure ou à la journée, pour vos rendez-vous et déplacements.</p><a href="#reservation" data-service="Chauffeur à la demande">Demander une mise à disposition</a></div></article>
+</div></section>
+<section id="tarifs" class="rates section"><div class="wrap rates-grid">
+<div><p class="eyebrow">TRANSFERTS AÉROPORT</p><h2>Les tarifs<br>par trajet</h2><p>Tarifs indicatifs en dirhams, à confirmer lors de la réservation.</p><a class="button gold" href="#reservation">Demander un devis</a></div>
+<div class="rates-table"><table><thead><tr><th scope="col">Trajet aller simple</th><th scope="col">Tarif</th></tr></thead><tbody>
+<tr><td>Aéroport Rabat-Salé ⇄ Rabat</td><td>100 DH</td></tr>
+<tr><td>Aéroport Rabat-Salé ⇄ Casablanca</td><td>500 DH</td></tr>
+<tr><td>Aéroport Mohammed V ⇄ Rabat</td><td>500 DH</td></tr>
+<tr><td>Aéroport Mohammed V ⇄ Casablanca</td><td>250 DH</td></tr>
+<tr><td>Aéroport Marrakech-Ménara ⇄ Marrakech</td><td>200 DH</td></tr>
+<tr><td>Aéroport Marrakech-Ménara ⇄ Agafay</td><td>400 DH</td></tr>
+<tr><td>Aéroport Fès-Saïss ⇄ Fès</td><td>150 DH</td></tr>
+<tr><td>Aéroport Tanger-Ibn Battouta ⇄ Tanger</td><td>200 DH</td></tr>
+</tbody></table></div></div></section>
+<section id="excursions" class="wrap section"><p class="eyebrow">EXCURSIONS PRIVÉES</p><h2>Découvrez le Maroc</h2><p class="section-copy">Véhicule privé avec chauffeur et départ depuis votre hôtel. Tarifs indicatifs pour un véhicule jusqu’à 4 passagers.</p>
+<figure class="destination-film">
+<video controls playsinline preload="none" poster="decouvrez-le-maroc.webp" aria-label="Montage de Rabat, Chefchaouen et Agafay">
+<source src="decouvrez-le-maroc.mp4" type="video/mp4">
+<a href="decouvrez-le-maroc.mp4">Voir le montage vidéo</a>
+</video>
+<figcaption>Rabat, Chefchaouen et Agafay en 12 secondes.</figcaption>
+</figure>
+<div class="tour-grid">
+<article><img loading="lazy" src="rabat.jpeg" alt=""><div><h3>Rabat</h3><p>Dès 800 DH</p><a href="#reservation" data-service="Excursion privée" data-destination="Rabat">Choisir cette excursion</a></div></article>
+<article><img loading="lazy" src="chefchaoun.jpeg" alt=""><div><h3>Chefchaouen</h3><p>Dès 1 400 DH</p><a href="#reservation" data-service="Excursion privée" data-destination="Chefchaouen">Choisir cette excursion</a></div></article>
+<article><img loading="lazy" src="agafay.jpeg" alt=""><div><h3>Désert d’Agafay</h3><p>Dès 1 500 DH</p><a href="#reservation" data-service="Excursion privée" data-destination="Désert d’Agafay">Choisir cette excursion</a></div></article>
+<article><img loading="lazy" src="ourikavalley.jpeg" alt=""><div><h3>Vallée de l’Ourika</h3><p>Dès 900 DH</p><a href="#reservation" data-service="Excursion privée" data-destination="Vallée de l’Ourika">Choisir cette excursion</a></div></article>
+<article><img loading="lazy" src="tangier.jpeg" alt=""><div><h3>Tanger</h3><p>Dès 1 300 DH</p><a href="#reservation" data-service="Excursion privée" data-destination="Tanger">Choisir cette excursion</a></div></article>
+<article><img loading="lazy" src="fez.jpeg" alt=""><div><h3>Fès</h3><p>Dès 900 DH</p><a href="#reservation" data-service="Excursion privée" data-destination="Fès">Choisir cette excursion</a></div></article>
+<article><img loading="lazy" src="ouzoud.jpeg" alt=""><div><h3>Cascades d’Ouzoud</h3><p>Dès 1 300 DH</p><a href="#reservation" data-service="Excursion privée" data-destination="Cascades d’Ouzoud">Choisir cette excursion</a></div></article>
+<article><img loading="lazy" src="essaouira.jpeg" alt=""><div><h3>Essaouira</h3><p>Dès 1 200 DH</p><a href="#reservation" data-service="Excursion privée" data-destination="Essaouira">Choisir cette excursion</a></div></article>
+</div></section>
+<section class="wrap instagram-block" aria-labelledby="instagram-title">
+<h2 id="instagram-title">Découvrez-nous sur Instagram</h2>
+<p>Envie de mieux nous connaître ? Découvrez nos services en vidéo et voyez comment nous accueillons et accompagnons nos clients au quotidien.</p>
+<a class="instagram-icon" href="https://www.instagram.com/morocco._.chauffeur/" aria-label="Voir le profil Instagram">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+<rect x="3" y="3" width="18" height="18" rx="5"/>
+<circle cx="12" cy="12" r="4"/>
+<circle cx="17.5" cy="6.5" r="1" stroke="none" fill="currentColor"/>
+</svg>
+</a>
+</section>
+<section class="wrap faq section" aria-labelledby="faq-title">
+<div><p class="eyebrow">INFORMATIONS PRATIQUES</p><h2 id="faq-title">Avant le départ</h2></div>
+<div>
+<details><summary>Comment confirmer ma réservation ?</summary><p>Envoyez votre demande par WhatsApp. Nous vous répondons avec le prix et la disponibilité, puis nous convenons du point de rendez-vous.</p></details>
+<details><summary>Où le chauffeur me retrouve-t-il ?</summary><p>Indiquez votre numéro de vol ou l’adresse de votre hôtel lors de l’échange. Le point de rencontre est fixé avec vous avant le trajet.</p></details>
+<details><summary>Puis-je prévoir plusieurs arrêts ou un aller-retour ?</summary><p>Oui. Précisez votre itinéraire, les arrêts souhaités et l’heure de retour dans votre message WhatsApp pour obtenir un devis adapté.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap footer">
+<div><a class="brand" href="#"><img src="logo.webp" alt=""><span>MOROCCO <strong>CHAUFFEUR</strong></span></a><p>Chauffeur privé basé à Rabat, Maroc</p></div>
+<div class="footer-links"><a dir="ltr" href="tel:+212775107098">+212 775 107 098</a><a dir="ltr" href="mailto:moroccochauffeur@gmail.com">moroccochauffeur@gmail.com</a><a href="https://www.instagram.com/morocco._.chauffeur/">Instagram</a><a href="https://wa.me/212775107098">WhatsApp</a></div>
+</div></footer>
+</body></html>
