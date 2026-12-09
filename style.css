@@ -1,0 +1,185 @@
+:root{--navy:#101e2b;--deep:#09131d;--gold:#ead29d;--paper:#faf7ef;--ink:#172431;--muted:#54606a;--line:#ddd7cb;--display:Georgia,serif;--sans:system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--sans)}img{display:block;max-width:100%}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a4772e;outline-offset:3px}.wrap{width:min(1180px,calc(100% - 72px));margin-inline:auto}header{background:var(--deep);color:#fff;border-bottom:1px solid #ffffff2b}.header{display:flex;align-items:center;justify-content:space-between;gap:22px;min-height:78px}.brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;letter-spacing:.12em;font-size:.72rem;white-space:nowrap}.brand img{width:86px;height:62px;flex:none;object-fit:contain}
+.header .brand{
+  gap:clamp(6px,2vw,12px);
+  font-size:clamp(.74rem,3.3vw,1.12rem);
+  font-weight:650;
+  letter-spacing:.035em;
+}
+.header .brand img{
+  width:clamp(44px,14vw,68px);
+  height:clamp(44px,14vw,68px);
+  border-radius:50%;
+  background:#fff;
+}
+.brand strong{color:var(--gold)}.footer-links a:hover{color:var(--gold)}.button{display:inline-flex;align-items:center;justify-content:center;padding:.77rem 1.25rem;min-height:46px;border:1px solid transparent;border-radius:5px;font:650 .9rem/1.25 var(--sans);text-decoration:none;cursor:pointer;transition:filter .18s,background .18s}.button:hover{filter:brightness(1.12)}.gold{background:var(--gold);color:var(--deep)}.glass{background:#101e2b66;border-color:#ffffff8c;color:white}
+.hero{color:#fff;background:linear-gradient(90deg,#09131df2 0%,#0b1623c9 31%,#0a141e24 79%),linear-gradient(0deg,#09131d85,transparent 35%),url('hero-mercedes-rabat.webp'),url('back2.jpeg');background-size:cover;background-position:center 53%;background-color:var(--navy)}.hero-inner{padding-block:clamp(72px,9vw,133px) clamp(120px,13vw,180px)}.eyebrow{font-size:.85rem;font-weight:750;letter-spacing:.16em;color:#745623;margin:0 0 13px}.hero .eyebrow,.rates .eyebrow{color:var(--gold)}h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.04;margin:0}h1{font-size:clamp(3.6rem,7.6vw,7.8rem);letter-spacing:-.07em}h1 em{color:var(--gold);font-weight:400}h2{font-size:clamp(2.16rem,4.4vw,4.45rem);letter-spacing:-.052em}h3{font-size:clamp(1.36rem,2.2vw,1.85rem)}.intro{max-width:450px;font-size:clamp(1rem,1.5vw,1.18rem);color:#f2eee6;margin:24px 0}.actions{display:flex;flex-wrap:wrap;gap:12px}
+.booking-wrap{position:relative;margin-top:-67px}.booking{background:#fffdfa;border:1px solid var(--line);padding:clamp(20px,3vw,36px);border-radius:9px;box-shadow:0 14px 45px #15202c1a}.booking-title{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 20px;margin-bottom:20px}.booking-title h2{font-size:2rem}.booking-title p,.form-bottom p{color:var(--muted);margin:0;font-size:.9rem}.fields{display:grid;grid-template-columns:1.15fr 1.2fr 1.2fr 1fr .85fr .58fr;gap:12px}.fields label{display:grid;min-width:0;gap:5px;font-size:.88rem;font-weight:650}.fields input,.fields select{font:inherit;font-weight:400;min-width:0;width:100%;border:1px solid #c8c4bb;border-radius:4px;padding:9px;background:#fff;color:var(--ink);height:45px}.fields select{appearance:none;padding-right:23px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Cpath fill='none' stroke='%23172431' d='m4 4 4 4 4-4'/%3E%3C/svg%3E") no-repeat right 6px center}.form-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px}
+.section{padding-block:clamp(58px,8vw,105px);scroll-margin-top:12px}.service-grid,.tour-grid{display:grid;gap:20px;margin-top:28px}.service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tour-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.service-grid article,.tour-grid article{background:#fffdfa;border:1px solid var(--line);border-radius:7px;overflow:hidden;display:flex;flex-direction:column}.service-grid article div,.tour-grid article div{padding:20px;display:flex;flex-direction:column;align-items:flex-start;flex:1}.service-grid img,.tour-grid img{width:100%;aspect-ratio:1.7;object-fit:cover;background:var(--navy)}.service-grid p,.tour-grid p,.section-copy,.faq details p{color:var(--muted)}.service-grid a,.tour-grid a{margin-top:auto;font-size:.9rem;font-weight:700;text-underline-offset:4px;color:#654719}.rates{background:var(--navy);color:#fffbf2}.rates-grid,.faq{display:grid;grid-template-columns:1fr 1.65fr;gap:clamp(25px,5vw,80px)}.rates p:not(.eyebrow){color:#d6dee5}.rates .button{margin-top:9px}.rates-table table{border-collapse:collapse;width:100%}.rates-table th,.rates-table td{padding:10px 0;text-align:left;border-bottom:1px solid #ffffff32}.rates-table th:last-child,.rates-table td:last-child{text-align:right;padding-left:13px;white-space:nowrap;color:var(--gold)}.section-copy{max-width:620px}.faq{border-top:1px solid var(--line)}details{padding:13px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:650}footer{background:var(--deep);color:#f9f4e9}.footer{display:flex;justify-content:space-between;gap:24px;padding-block:34px}.footer p{margin:8px 0;color:#d1dae2}.footer-links{display:flex;flex-wrap:wrap;justify-content:flex-end;align-content:center;gap:10px 20px}.footer-links a{font-size:.9rem;text-underline-offset:4px}
+@media(max-width:1000px){.fields{grid-template-columns:repeat(3,minmax(0,1fr))}.tour-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.wrap{width:calc(100% - 36px)}.header{gap:12px;padding-block:6px}.hero{background-position:61% center}.hero-inner{padding-block:clamp(28px,7vw,48px) 117px}.service-grid{grid-template-columns:1fr}.tour-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tour-grid article div{padding:13px}.rates-grid,.faq{grid-template-columns:1fr}.fields{grid-template-columns:repeat(2,minmax(0,1fr))}.fields label:nth-child(2),.fields label:nth-child(3),.fields label:first-child{grid-column:1/-1}.form-bottom,.footer{align-items:flex-start;flex-direction:column}.footer-links{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+
+.destination-film{margin:26px 0 0;max-width:880px}
+.destination-film video{display:block;width:100%;aspect-ratio:16/9;background:var(--deep);border-radius:8px}
+.destination-film figcaption{margin-top:8px;color:var(--muted);font-size:.9rem}
+
+.floating-whatsapp{
+  position:fixed;
+  z-index:10;
+  right:calc(20px + env(safe-area-inset-right, 0px));
+  bottom:calc(20px + env(safe-area-inset-bottom, 0px));
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-width:56px;
+  min-height:56px;
+  padding:0 17px;
+  border:2px solid #fff;
+  border-radius:999px;
+  background:#087643;
+  color:#fff;
+  box-shadow:0 5px 20px #09131d45;
+  font-size:.9rem;
+  font-weight:700;
+  text-decoration:none;
+}
+.floating-whatsapp:hover{background:#065e36}
+.floating-whatsapp:focus-visible{outline:3px solid #bb8637;outline-offset:3px}
+@media(max-width:600px){
+  .floating-whatsapp{right:calc(12px + env(safe-area-inset-right, 0px));bottom:calc(12px + env(safe-area-inset-bottom, 0px));padding:0}
+  .floating-whatsapp span{display:none}
+  .footer{padding-bottom:calc(78px + env(safe-area-inset-bottom, 0px))}
+}
+
+:is(.language-menu,.section-menu){position:relative;flex:none;padding:0;border:0;font-size:.9rem}
+:is(.language-menu,.section-menu) summary{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  min-width:48px;
+  min-height:40px;
+  padding-inline:8px;
+  list-style:none;
+  border:1px solid #ffffff50;
+  border-radius:999px;
+  color:#fff;
+}
+:is(.language-menu,.section-menu) summary::-webkit-details-marker{display:none}
+.language-menu summary::after{content:'';width:5px;height:5px;border:solid currentColor;border-width:0 1px 1px 0;transform:translateY(-2px) rotate(45deg)}
+:is(.language-menu,.section-menu) ul{
+  position:absolute;
+  inset-block-start:calc(100% + 8px);
+  inset-inline-end:0;
+  z-index:12;
+  min-width:132px;
+  margin:0;
+  padding:5px;
+  list-style:none;
+  background:var(--navy);
+  border:1px solid #ffffff50;
+  border-radius:8px;
+  box-shadow:0 8px 24px #09131d70;
+}
+:is(.language-menu,.section-menu) a{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:4px;text-decoration:none}
+.language-flag{font-size:1.05rem;line-height:1;flex:none}
+:is(.language-menu,.section-menu) a:hover,.language-menu a[aria-current]{background:#ffffff15;color:var(--gold)}
+[dir="rtl"] .hero{background-image:linear-gradient(270deg,#09131df2 0%,#0b1623c9 31%,#0a141e24 79%),linear-gradient(0deg,#09131d85,transparent 35%),url('hero-mercedes-rabat.webp'),url('back2.jpeg')}
+[dir="rtl"] .rates-table :is(th,td){text-align:start}
+[dir="rtl"] .rates-table :is(th,td):last-child{text-align:end;padding-left:0;padding-inline-start:13px}
+[dir="rtl"] .fields select{background-position:left 6px center;padding:9px;padding-inline-end:23px}
+
+.header-controls{display:flex;align-items:center;gap:8px}
+.section-menu summary{min-width:44px;min-height:44px}
+.menu-icon{
+  color:var(--gold);
+  width:16px;
+  height:14px;
+  background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat;
+  border-block:2px solid currentColor;
+}
+.availability{
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+  max-width:100%;
+  margin:0 0 clamp(16px,3vw,24px);
+  padding:.3rem .62rem;
+  border:1px solid #ead29d60;
+  border-radius:999px;
+  background:#101e2b26;
+  color:var(--gold);
+  font-size:.8125rem;
+  line-height:1.35;
+  font-weight:700;
+  letter-spacing:.055em;
+  text-transform:uppercase;
+}
+.availability::before{
+  content:'';
+  width:.32rem;
+  height:.32rem;
+  flex:none;
+  border-radius:50%;
+  background:currentColor;
+  box-shadow:0 0 .65rem #ead29d80;
+}
+[dir="rtl"] .availability{letter-spacing:normal}
+@media(max-width:390px){
+  .header{width:calc(100% - 24px);gap:6px}
+  .header-controls{gap:5px}
+  .language-menu summary{gap:4px;padding-inline:6px}
+}
+
+.instagram-block{
+  padding:0 12px;
+  margin-block-end:clamp(44px,6vw,76px);
+  text-align:center;
+}
+.instagram-block p{max-width:480px;margin:12px auto 18px;color:var(--muted)}
+.instagram-icon{
+  display:inline-grid;
+  place-items:center;
+  width:52px;
+  height:52px;
+  border-radius:14px;
+  background:radial-gradient(circle at 28% 108%,#ffdc80 5%,#f77737 26%,#e1306c 48%,#c13584 68%,#5851db 100%);
+  color:#fff;
+}
+.instagram-icon:hover{filter:brightness(1.1)}
+
+.phone-field{grid-column:span 3;display:grid;gap:5px;max-width:480px}
+.phone-control{display:flex;border:1px solid #c8c4bb;border-radius:5px;background:#fff}
+.phone-control:focus-within{outline:2px solid #a4772e;outline-offset:2px}
+.phone-country{position:relative;display:flex;align-items:center;flex:none;background:#f5f2eb;border-right:1px solid #ded8cb;border-radius:4px 0 0 4px}
+.phone-prefix{display:flex;align-items:center;gap:7px;padding-inline:11px;min-width:82px;font-size:.9rem;font-weight:650;white-space:nowrap}
+.phone-prefix::after{content:'';width:5px;height:5px;border:solid #54606a;border-width:0 1px 1px 0;transform:translateY(-2px) rotate(45deg)}
+.fields .phone-country select{position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}
+.fields .phone-control input{border:0;background:transparent;flex:1;font-size:1rem}
+.fields .phone-country select:focus-visible,.fields .phone-control input:focus-visible{outline:none}
+.phone-help{font-size:.85rem;color:var(--muted);margin:0}
+@media(max-width:720px){.phone-field{grid-column:1/-1}}
+
+.booking-picker{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:5px;
+  min-width:0;
+  height:45px;
+  padding-inline:9px;
+  border:1px solid #c8c4bb;
+  border-radius:4px;
+  background:#fff;
+  color:var(--muted);
+  font-weight:400;
+}
+.booking-picker.has-value{color:var(--ink)}
+.picker-value{white-space:nowrap;font-variant-numeric:tabular-nums}
+.booking-picker svg{flex:none;pointer-events:none}
+.booking-picker:focus-within{outline:2px solid #a4772e;outline-offset:2px}
+.fields .booking-picker input{position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}
+.booking-picker input::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;cursor:pointer}
