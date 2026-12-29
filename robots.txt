@@ -4,4 +4,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://moroccochauffeur.oussaidoussama456.workers.dev/sitemap.xml
+Sitemap: https://moroccouktravel.com/sitemap.xml
